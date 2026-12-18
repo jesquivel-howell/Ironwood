@@ -757,6 +757,85 @@
     max-width: 880px;
   }
 
+  /* ---------- PAST RETREATS ---------- */
+  .past-retreats {
+    background-color: #0e0e16;
+    padding: 70px 24px;
+    text-align: center;
+  }
+
+  .past-retreats h1 {
+    color: #ffffff;
+    font-size: clamp(36px, 5vw, 56px);
+    font-weight: 700;
+    line-height: 1.2;
+    margin: 0 0 16px;
+  }
+
+  .past-retreats h2 {
+    color: #a3c5df;
+    font-size: 15px;
+    font-weight: 500;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    line-height: 1.6;
+    margin: 0 0 40px;
+  }
+
+  .past-retreats .logo-grid {
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: 20px;
+    max-width: 1320px;
+    margin: 0 auto;
+  }
+
+  .past-retreats .logo-card {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #ffffff;
+    border-radius: 8px;
+    height: 105px;
+    padding: 16px 24px;
+    box-sizing: border-box;
+  }
+
+  .past-retreats .logo-card img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+  }
+
+  @media (max-width: 1024px) {
+    .past-retreats .logo-grid {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+  }
+
+  @media (max-width: 600px) {
+    .past-retreats {
+      padding: 50px 20px;
+    }
+
+    .past-retreats .logo-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    .past-retreats .logo-card {
+      height: 90px;
+      padding: 12px 18px;
+    }
+
+    .past-retreats h2 {
+      font-size: 12px;
+      margin-bottom: 30px;
+    }
+  }
+
+  
   /* ---------- GALLERY ---------- */
   .gallery {
     background: var(--cream-warm);
@@ -1394,6 +1473,65 @@
   </div>
 </section>
 
+<!-- ====== PAST RETREATS ====== -->
+<section class="past-retreats">
+
+  <h1>Past Retreats</h1>
+
+  <h2>Trusted by teams who build together</h2>
+
+  <div class="logo-grid">
+
+    <div class="logo-card">
+      <img
+        src="brand_assets/img/ortolani_logo.jpg"
+        alt="Ortolani Services"
+        loading="lazy"
+      >
+    </div>
+
+    <div class="logo-card">
+      <img
+        src="brand_assets/img/hood_logo.webp"
+        alt="Hood"
+        loading="lazy"
+      >
+    </div>
+
+    <div class="logo-card">
+      <img
+        src="brand_assets/img/grb_logo.png"
+        alt="Genesee Regional Bank"
+        loading="lazy"
+      >
+    </div>
+
+    <div class="logo-card">
+      <img
+        src="brand_assets/img/garlock_logo.png"
+        alt="Garlock"
+        loading="lazy"
+      >
+    </div>
+
+    <div class="logo-card">
+      <img
+        src="brand_assets/img/corning_logo.png"
+        alt="Corning"
+        loading="lazy"
+      >
+    </div>
+
+    <div class="logo-card">
+      <img
+        src="brand_assets/img/barilla_logo.webp"
+        alt="Barilla"
+        loading="lazy"
+      >
+    </div>
+  </div>
+</section>
+  
 <!-- ====== GALLERY ====== -->
 <section class="gallery" id="gallery">
   <div class="wrap">
